@@ -25,6 +25,7 @@ Data structures, algorithms, and LeetCode solutions.
 - [Binary Search Tree (BST)](./cpp-ds/binarytree.cpp)
 - [AVLTree](./cpp-ds/AVLTree.cpp)
 - [Heaps](./cpp-ds/heap.cpp)
+- [Graphs](./cpp-ds/graph.cpp)
 
 ## Python
 
