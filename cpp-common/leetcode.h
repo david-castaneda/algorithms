@@ -3,6 +3,8 @@
 // Common libraries needed in LeetCode style problems.
 #include <algorithm>
 #include <iostream>
+#include <limits.h>
+#include <numeric>
 #include <queue>
 #include <set>
 #include <stack>
