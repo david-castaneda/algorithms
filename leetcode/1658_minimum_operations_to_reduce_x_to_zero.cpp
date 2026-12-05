@@ -18,13 +18,16 @@ class Solution {
         }
 
         while (p2 < nums.size()) {
+            // grow
             cur_sum += nums[p2];
 
+            // shrink
             while (cur_sum > total_sum - x) {
                 cur_sum -= nums[p1];
                 p1++;
             }
 
+            // record
             if (cur_sum == total_sum - x) {
                 best = min(best, n - p2 + p1 - 1);
             }
