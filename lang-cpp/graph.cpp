@@ -35,6 +35,11 @@
     - Ordering
     - Start node (no root unlike tree)
     - No notion of completeness (ie. cycles)
+
+    Types of edges:
+    - Discovery edge
+    - Cross edge
+    - Back edge
 */
 
 #include <queue>
@@ -68,6 +73,8 @@ int main() {
             bfs(i, adj, visited); // mark every group visited aka. flood
         }
     }
+
+    // TODO: cycle detection
 }
 
 // DFS recursively (depth first search)

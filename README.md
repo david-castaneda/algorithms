@@ -7,7 +7,7 @@ Data structures, algorithms, and LeetCode solutions.
 - Hashmaps & Hashsets
 - Two Pointers
 - Binary Search
-- Linked Search
+- Linked List
 - Stacks & Queues
 - Sliding Window
 - Recursion
@@ -29,16 +29,16 @@ Data structures, algorithms, and LeetCode solutions.
 
 ## Python
 
-- [Two Pointer](./arrays/two_pointer.ipynb)
-- [Sliding Window](./arrays/sliding_window.ipynb)
-- [Queues](./queue.ipynb)
-- [Stacks](./stack.ipynb)
-- [Linked List](./linked_lists/0_linked_list.ipynb)
-- [Trees](./trees/0_trees.ipynb)
-- [Binary Search Tree (BST)](./trees/0_bst.ipynb)
-- [Heaps](./heaps.ipynb)
-- [Backtracking, Subsets, Permutations](./backtracking.ipynb)
-- [Graphs](./graphs.ipynb)
+- [Two Pointer](./lang-python/two_pointer.ipynb)
+- [Sliding Window](./lang-python/sliding_window.ipynb)
+- [Queues](./lang-python/queue.ipynb)
+- [Stacks](./lang-python/stack.ipynb)
+- [Linked List](./lang-python/linked_list.ipynb)
+- [Trees](./lang-python/trees.ipynb)
+- [Binary Search Tree (BST)](./lang-python/bst.ipynb)
+- [Heaps](./lang-python/heaps.ipynb)
+- [Backtracking, Subsets, Permutations](./lang-python/backtracking.ipynb)
+- [Graphs](./lang-python/graphs.ipynb)
 
 ## Algorithms
 
@@ -56,23 +56,3 @@ Data structures, algorithms, and LeetCode solutions.
 
 ASCII - https://www.ascii-code.com/
 
-## Java APIs
-
-- [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
-- [Character](https://docs.oracle.com/javase/8/docs/api/java/lang/Character.html)
-- [ArrayList](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html)
-- [Collections](https://docs.oracle.com/javase/8/docs/api/java/util/Collections.html)
-- [HashMap](https://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html)
-- [HashSet](https://docs.oracle.com/javase/8/docs/api/java/util/HashSet.html)
-- [PriorityQueue](https://docs.oracle.com/javase/8/docs/api/java/util/PriorityQueue.html)
-- [Deque](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html)
-- [Iterator](https://docs.oracle.com/javase/8/docs/api/java/util/Iterator.html)
-- [TreeMap](https://docs.oracle.com/javase/8/docs/api/java/util/TreeMap.html)
-
-| Task                            | API                                                    | Example                                                                 | Notes                                                                                           |
-| ------------------------------- | ------------------------------------------------------ | ----------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| Sort an array (ascending)       | `Arrays.sort(...)`                                     | `int[] a = {3,1,2}; Arrays.sort(a);`                                    | Primitives sort ascending. For objects, you can pass a `Comparator`.                            |
-| Binary search in a sorted array | `Arrays.binarySearch(...)`                             | `int i = Arrays.binarySearch(a, target);`                               | Array must be sorted. Returns index if found, otherwise `-(insertionPoint) - 1`.                |
-| Sort a string (lexicographic)   | `toCharArray()`, `Arrays.sort(...)`, `new String(...)` | `char[] c = s.toCharArray(); Arrays.sort(c); String t = new String(c);` | Sorts by Unicode code point. Use `s.toLowerCase()` first if you want case-insensitive behavior. |
-| Integer min/max value           | `Integer.MIN_VALUE`, `Integer.MAX_VALUE`               | `int lo = Integer.MIN_VALUE, hi = Integer.MAX_VALUE;`                   | Useful as sentinels and bounds in algorithms.                                                   |
-| Double infinity                 | `Double.POSITIVE_INFINITY`, `Double.NEGATIVE_INFINITY` | `double inf = Double.POSITIVE_INFINITY;`                                | Also: `Double.isInfinite(x)` to check.                                                          |
